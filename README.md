@@ -1,1 +1,1 @@
-# My CV created in HTML with CSS by me
+# My CV created in HTML with CSS by myself
